@@ -1,0 +1,25 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# NEVER commit raw datasets or large model weights
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+
+# Experiment logs & secrets
+wandb/
+mlruns/
+.env
+.env.local
